@@ -35,8 +35,8 @@
 # will delete the executable and any object files in your directory.
 #
 
-LASTNAME=
-FIRSTNAME=
+LASTNAME=Truong
+FIRSTNAME=Tommy
 HW=1
 
 RUNOPTIONS=Hello World
