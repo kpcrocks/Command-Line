@@ -1,20 +1,26 @@
 /**************************************************************
-* Class:  CSC-415-0# Fall 2022
-* Name:
-* Student ID:
-* GitHub Name:
+* Class:  CSC-415-03 Fall 2022
+* Name: Tommy Truong
+* Student ID: 913660519
+* GitHub Name: kpcrocks
 * Project: Assignment 1 – Command Line Arguments
 *
-* File: <name of this file>
+* File: Truong_Tommy_HW1_main.c
 *
-* Description:
+* Description: This program is to show the use of command
+*		line arguments in a C program.
 *
 **************************************************************/
 
 
 #include <stdio.h>
-int main() {
-   // printf() displays the string inside quotation
-   printf("Hello, World!");
-   return 0;
+#include <string.h>
+int main( int argc, char *argv[]) {
+    printf("\nThere were %d arguments on the command line.\n", argc);
+    
+    for(int i=0; i<argc; i++){
+        printf("Argument %.2d:    %s\n",i,argv[i]);
+    }
+
+    return 0;
 }
