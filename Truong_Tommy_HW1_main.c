@@ -15,9 +15,12 @@
 
 #include <stdio.h>
 #include <string.h>
+
 int main( int argc, char *argv[]) {
+   
     printf("\nThere were %d arguments on the command line.\n", argc);
-    
+   
+    // .2d is to add that 0 in front of the numbers. 2 decimal places
     for(int i=0; i<argc; i++){
         printf("Argument %.2d:    %s\n",i,argv[i]);
     }
